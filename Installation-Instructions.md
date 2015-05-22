@@ -1,0 +1,1 @@
+Installation instructions will be placed here once the plugin has a successful release.
