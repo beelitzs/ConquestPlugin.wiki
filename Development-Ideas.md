@@ -22,8 +22,7 @@ Current suggestions received so far:
 5. shops work in one of 2 modes    
 	direct purchase    
 	shipments
-7. Faction Component Shop
-
+6. Faction Component Shop
 -Simple mod to add custom components that can only be purchased via the faction points shop. eg a component called the "Advanced Computer Part" or "Advanced Reactor Component"
 -Faction components are purchased the same way other faction resources are,  via a faction leader or owner slash command and faction reward points acquired via asteroid capture.
 -Parts would spawn in front of player for them to collect and use as necessary
