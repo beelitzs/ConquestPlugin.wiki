@@ -21,5 +21,38 @@ Current suggestions received so far:
 4. shipments have varying levels of defenses based on material carrying and insurance      
 5. shops work in one of 2 modes    
 	direct purchase    
-	shipments      
+	shipments
+7. Faction Component Shop
+
+-Simple mod to add custom components that can only be purchased via the faction points shop. eg a component called the "Advanced Computer Part" or "Advanced Reactor Component"
+-Faction components are purchased the same way other faction resources are,  via a faction leader or owner slash command and faction reward points acquired via asteroid capture.
+-Parts would spawn in front of player for them to collect and use as necessary
+-Faction components do not have a blueprint sbc file and cannot be manufactured, can only be acquired through the faction points shop.
+
+Pros: Can further develop the need for faction organisation and cooperation if special components must be purchased with asteroid capture points, so factions can build more advanced ships, should be fairly simple to implement with minimal recoding and modding if it uses a similar system as the currently intended method of allowing faction owners/leaders to purchase with slash commands
+
+Cons: components need to be worth buying and not overpriced, too many components will become a hassle to manage, pricing needs to be "right".
+
+
+7. Faction Assembler and Other Machines
+-Special machines, such as a "Faction Assembler" that require the above faction components to place and build. 
+-Machines would likely use one or handful of faction components,  and the rest would be vanilla components.
+-Faction Machines would be used for specific faction team orientated purposes. 
+
+Pros: Further purposes for spending the faction points, more things to do, more reason for faction cooperation and good base building.
+
+Cons: Faction machines need to be worthwhile and not a waste of time
+
+8. Faction Mod Block Rebalance
+
+-A partial rebalance of blocks from various mods to simultaneously address some balance issues as well as encourage team play. 
+-For example: 
+--Most or all vanilla blocks get designated as "Tech 0" blocks. 
+--The "advanced thruster" component found in the tired thruster pack is moved to be constructable only in the Faction Assembler and is reclassified as "Tech 1" component, or whatever name is appropriate. Same goes for arc reactor components for arc reactors.
+
+Pros: Adds a tech tree to the game where by certain pre-requisites have to be met to effectively "unlock" more high tech equipment.Adds survival progression. The tech tree "unlocking" is in the form of physically buildable blocks, which are physically attackable/raidable.
+
+Cons: Is it even possible modwise to have components restricted to special assemblers without the need for scripting? Further sbc file investigations need to be done. Sbc file modding would be the ideal way to do this as its the simplest. Rebalnce mods could turn into a bloated mess if not careful. Re balancing blocks in chasing "realism" and grinding for the sake of stretching out gameplay, there's a trade off to be had between adding tech progression and unpleasant grindy-ness (think Minecraft technology mods like Industrial Craft and Greg Tech for an example of excessively grindy mods)
+
+     
  
