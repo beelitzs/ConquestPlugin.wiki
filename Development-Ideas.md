@@ -8,9 +8,13 @@ Current suggestions received so far:
 
 # New Suggestion waiting for approval
 implement government that controls shipments
+
 	government controls pricing
+
 	has a central station where
+
 		alliances can be formed
+
 		negotiations can occur 
 	station has high level of defenses set to only target ships with weapons that are not tagged as government
 shipments originate from resource depos
