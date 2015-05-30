@@ -10,6 +10,8 @@ This plugin creates a gamemode where players can build stations on asteroids to 
 * Faction Leaderboard: Dialog box showing faction with the most collective asteroid control.
 * FactionPoints (Currency): Factions gain a number of FactionPoints based on controlled asteroids.
 * Losing Control: A player loses control of an asteroid if the capture requirements are no longer met.
+* Shop: Faction Leaders can view the shop and buy processed materials.
+* Transferring Currency: Factions can use FP to create an economy and trade with other Factions.
 
 ---
 This plugin is currently under development Suggestions from the Space Engineers community are most welcome and will be reviewed.
