@@ -1,1 +1,9 @@
-Installation instructions will be placed here once the plugin has a successful release.
+Installation Instructions
+-------------------------
+
+1. Extract the released zip file.
+2. Copy the Folder "Conquest" from the zip.
+3. Paste folder into %appdata%\SpaceEngineersDedicated\Mods.
+4. Add the client mod # 449013209 into the server settings.
+
+NOTE: This plugin was built for SEServerExtender version 1.84.10.491
