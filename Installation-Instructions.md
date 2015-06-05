@@ -6,4 +6,4 @@ Installation Instructions
 3. Paste folder into %appdata%\SpaceEngineersDedicated\Mods.
 4. Add the client mod # 449013209 into the server settings.
 
-NOTE: This plugin was built for SEServerExtender version 1.84.10.491
+NOTE: This plugin was built for SEServerExtender version 1.85.08.506
